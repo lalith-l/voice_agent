@@ -1,0 +1,13 @@
+{
+    "101": {
+        "customer": "Lalith",
+        "status": "Out for Delivery",
+        "items": ["Pepperoni Pizza", "Coke"]
+    },
+    "102": {
+        "customer": "Rahul",
+        "status": "Delayed",
+        "reason": "Oven malfunction",
+        "items": ["Veggie Supreme", "Garlic Knots"]
+    }
+}
